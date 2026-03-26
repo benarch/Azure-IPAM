@@ -14,7 +14,7 @@
     "@azure/msal-react": "^2.0.12",
     "ag-grid-community": "^31.0.3",
     "ag-grid-react": "^31.0.3",
-    "axios": "^1.6.7",
+    "axios": "^1.13.5",
     "date-fns": "^3.3.1",
     "ip-address": "^9.0.5",
     "lucide-react": "^0.563.0",
