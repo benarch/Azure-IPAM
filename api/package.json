@@ -18,7 +18,7 @@
     "@azure/arm-subscriptions": "^5.1.0",
     "@azure/identity": "^4.0.1",
     "@azure/functions": "^4.3.0",
-    "ip-address": "^9.0.5"
+    "ip-address": "^10.1.1"
   },
   "devDependencies": {
     "@types/node": "^20.x",
